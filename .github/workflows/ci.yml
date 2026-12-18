@@ -20,5 +20,5 @@ jobs:
   python:
     uses: yut0takagi/takachanman-ci/.github/workflows/python.yml@v1
     with:
-      # Pipfile と Pipfile.lock は 3.13。.python-version（3.10.13）ではなくこちらに合わせる
+      # requirements.txt の ipython 9.0.2 は 3.11 以上。.python-version（3.10.13）では入らないので 3.13 で確かめる
       python-version: "3.13"
