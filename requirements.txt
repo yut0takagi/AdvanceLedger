@@ -84,7 +84,7 @@ pyzmq==26.3.0
 requests==2.34.2
 requests-toolbelt==0.10.1
 rsa==4.9
-setuptools==78.1.0
+setuptools==78.1.1
 six==1.17.0
 SQLAlchemy==2.0.40
 stack-data==0.6.3
